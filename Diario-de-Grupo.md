@@ -46,7 +46,8 @@ Asistentes:
     Acuerdo 2022-01-01: Definimos cuales van a ser los incrementos que finalmente vamos a implementar en nuestro proyecto. 
 
     Acuerdo 2022-01-02: Asignamos cada incremento a la persona/s encargada/s de realizarlas.
-ACTA 2022-02 
+
+## ACTA 2022-02 
 
 Asistentes: 
 
@@ -67,7 +68,8 @@ Asistentes:
     Acuerdo 2022-02-01: Definimos el patrón del nombre de las distintas ramas dependiendo de su función. 
 
     Acuerdo 2022-02-02: Definimos el patrón para definir el versionado de las actualizaciones en las ramas. 
-ACTA 2022-03 
+
+## ACTA 2022-03 
 
 Asistentes: 
 
@@ -89,7 +91,7 @@ Asistentes:
 
     Acuerdo 2022-03-02: Definimos los pasos a seguir para configurar el proyecto. 
 
-ACTA 2022-04 
+## ACTA 2022-04 
 
 Asistentes: 
 
