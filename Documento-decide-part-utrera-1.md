@@ -6,10 +6,10 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [García Pastrana, Carmen](https://github.com/cargarpas1) | HH | XX | YY | ZZ | II | Implementación HomePage
 [Cuevas  Gallardo, José Antonio](https://github.com/joscuegal1) | HH | XX | YY | ZZ | II | Gráfica y descarga de datos de votación múltiple y scoring
-[Tinajero Herrera, Alba](https://github.com/albtinher) | HH | XX | YY | ZZ | II | Votación Binaria y Votación Múltiple
+[Tinajero Herrera, Alba](https://github.com/albtinher) | HH | XX | YY | ZZ | II | VVotación Binaria, Votación Score y visualización del booth.
 [Rivas Llamas, Manuel](https://github.com/mrivas10) | HH | XX | YY | ZZ | II | Bot de Telegram
 [Morales Borreguero, José Carlos](https://github.com/JoseCarlosMorales | HH | XX | YY | ZZ | II | Gráfica y descarga de datos de votación simple y binaria
-[Mayo Salvatierra, Inmaculada](https://github.com/mysInma) | HH | XX | YY | ZZ | II | Votación Binaria y Votación Score 
+[Mayo Salvatierra, Inmaculada](https://github.com/mysInma) | HH | XX | YY | ZZ | II | Validación de lenguaje ofensivo, modo oscuro y claro en las votaciones y pie de página.
 
 
 ### Integración con otros equipos
