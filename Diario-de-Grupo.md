@@ -17,10 +17,10 @@
 # Resumen de total de reuniones empleadas en el equipo
 
 * Total de reuniones: 4
-* Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 4
-* Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 2,5 horas
+* Total de reuniones presenciales: 2
+* Total de reuniones virtuales: 5
+* Total de tiempo empleado en reuniones presenciales: 4,5 horas
+* Total de tiempo empleado en reuniones virtuales: 6,5 horas
 
 
 ## ACTA 2022-01
