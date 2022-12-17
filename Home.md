@@ -1,6 +1,5 @@
 ### Welcome to the decide-part-utrera-1 wiki!
 Here you can see more information about our project, have a good trip!
-
 ![EGC-logo](https://user-images.githubusercontent.com/91564050/208237016-c25d5eee-94ab-42d4-a3ba-69485ab942da.png)
 
 * Grupo 1
