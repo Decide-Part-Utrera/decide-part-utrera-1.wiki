@@ -1,8 +1,9 @@
 # Apartados del documento 
 
 ### Indicadores del proyecto
+Sobre la gestión interna de nuestro equipo, dos de los componentes aprobaron la asignatura y abandonaron el proyecto. Desde el principio, éramos conscientes de que este abandono podía suceder y no afectó al desarrollo del proyecto. 
 
-/ Ya no forman parte del grupo
+**_/ Ya no forman parte del grupo_**
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
