@@ -16,12 +16,15 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 
 ### Integración con otros equipos
+La relación con el resto de los equipos (utrera) empezó siendo buena, hicimos alguna reunión para ver el seguimiento de cada proyecto, también nos preguntábamos dudas por el grupo de whatsapp que teníamos en común. Tras pasar varias semanas uno de los equipos dejó de interactuar con los demás produciendo las dudas de si iba a ser posible la integración. 
+
+Al final de M3 el equipo que iba más avanzado decidió que no iba a integrar por cuestiones de tiempo. 
 
 ## Resumen ejecutivo
 
 
 ### Descripción del sistema
-El proyecto decide-full-alcazaba es una plataforma web de voto que permite hacer encuestas y votaciones a través de Internet. Dicha aplicación está basada en el framework de Django, además de usar tecnologías JavaScript como VueJS y ReactJS o frameworks CSS (Bootstrap). El proyecto está subdividido en distintos módulos independientes (ya que cada módulo puede trabajarse por separado sin necesidad de usar lenguajes diferentes) que están conectados entre sí mediante una API.
+El proyecto decide-full-utrera-1 es una plataforma web de voto que permite hacer encuestas y votaciones a través de Internet. Dicha aplicación está basada en el framework de Django, además de usar tecnologías JavaScript como VueJS y ReactJS o frameworks CSS (Bootstrap). El proyecto está subdividido en distintos módulos independientes (ya que cada módulo puede trabajarse por separado sin necesidad de usar lenguajes diferentes) que están conectados entre sí mediante una API.
 
 En el siguiente esquema se puede ver los módulos que componen Decide.
 
